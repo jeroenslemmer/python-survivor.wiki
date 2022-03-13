@@ -165,6 +165,6 @@ def show(self):
 Geeft de string terug die het object van de creature beschrijft
 #### Code voorbeeld
 ```python
-def show(self):
+def str(self):
     return 'Sire ' + self.name + ' the Magnificant' 
 ```
