@@ -142,7 +142,7 @@ def show(self):
     if self.health < 4:
         return 'R', 'red'
 ```
-### \__str__() 
+### `__str__`() 
 Geeft de string terug die de status beschrijft van de creature in de arena.
 #### Code voorbeeld
 ```python
