@@ -55,7 +55,7 @@ enzovoort...
 
 ### `__init__`(type: str, name: str, color: str, character: str)
 Bepaalt de eigenschappen bij het maken van een Creature object
-**Code voorbeeld**
+#### Code voorbeeld
 ```python
 hero = MyCreature('knight','Ivanhoe','white','I')
 ```
