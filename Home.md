@@ -4,8 +4,6 @@
 Survivor is een python terminal programma dat een arena toont met creatures die vechten voor hun leven. Met weapons, armors en healthpacks. Klaar voor de strijd. Hoe slimmer de code van de creature hoe meer kans op overleven. Codeer jouw eigen Creature Hero en win dit gevecht! Survivor is turn based!
 #### **Bekijk het filmpje:**
 [![Filmpje van de arena](http://img.youtube.com/vi/gs_btWxNzVM/0.jpg)](http://www.youtube.com/watch?v=gs_btWxNzVM)
-<a href="http://www.youtube.com/watch?v=gs_btWxNzVM" alt="Filmpje van de arena" target="_blank"><img src="http://img.youtube.com/vi/gs_btWxNzVM/0.jpg"/> </a>
-
 
 ## Zelf een superieure Creature coderen
 Het programma survivor.py gebruikt de **core library** met daarin de base class **Creature**.
