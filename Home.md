@@ -208,6 +208,6 @@ start het gevecht om te overleven en het tonen van de situatie
     arena.start()
 ```
 Te gebruiken properties:
-####  width: int --> breedte (horizontaal) van het slagveld
-####   height: int --> hoogte (verticaal) van het slagveld
-####   pause: Bool --> moet het proces bij elke beurt worden gepauzeerd voor debugging?
+####     width: int --> breedte (horizontaal) van het slagveld
+####     height: int --> hoogte (verticaal) van het slagveld
+####     pause: Bool --> moet het proces bij elke beurt worden gepauzeerd voor debugging?
