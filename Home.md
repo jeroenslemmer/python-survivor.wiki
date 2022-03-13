@@ -143,7 +143,7 @@ def show(self):
         return 'R', 'red'
 ```
 ### `__str__`() 
-Geeft de string terug die de status beschrijft van de creature in de arena.
+Geeft de string terug die het object van de creature beschrijft
 #### Code voorbeeld
 ```python
 def show(self):
