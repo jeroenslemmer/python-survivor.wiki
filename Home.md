@@ -19,16 +19,16 @@ arena.registerCreature(MyCreature(name='Hero', character='P'))
 ## Wat is de Creature class?
 Een object van deze class is een creature. Wat kan een creature doen?
 
-* Het kan reageren per beurt in an arena (Arena class).
+* Het kan reageren per beurt in de arena (Arena class).
 
-    * it can walk and pick up items to provide it with attack, defense and health
+    * het kan lopen en voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
-    * it can see nearby items and nearby creatures and there position
+    * het kan nabije voorwerpen en nabije creatures zien en hun positie.
 
-    * it can hit other creatures at its position
+    * het kan andere creatures aanvallen bij een ontmoeting
    
-* It exposes certain properties as: x, y, name, attack, defense and health
+* Het toont eigenschappen zoals: positie, naam, aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
-* It can not make good decisions on how to react to nearby items and nearby creatures. 
-     This intelligence has to be added in an extended class
+* Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en creatures. 
+     Deze slimheid moet nog worden toegevoegd.
 
