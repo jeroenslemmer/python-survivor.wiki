@@ -207,7 +207,7 @@ Registreer een source en plaats het random verspreid in het slagveld.
     arena.registerSource(core.Weapon, 0.02)
 ```
 ### start()
-start het gevecht om te overleven en het tonen van de situatie
+start het gevecht en het toont de situatie
 #### Code voorbeeld
 ```python
     arena.start()
