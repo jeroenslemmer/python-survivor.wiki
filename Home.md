@@ -147,5 +147,5 @@ Geeft de string terug die het object van de creature beschrijft
 #### Code voorbeeld
 ```python
 def show(self):
-    return self.name + ' met verborgen status' 
+    return 'Sire ' + self.name + ' the Magnificant' 
 ```
