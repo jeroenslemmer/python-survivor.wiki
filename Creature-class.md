@@ -1,4 +1,4 @@
-## Wat is de Creature class?
+## What is the Creature class?
 An object of this class is a creature. What can a creature do?
 
 * It can act (turn-based) in an arena (Arena class).
@@ -13,3 +13,4 @@ An object of this class is a creature. What can a creature do?
    
 * It can not make good decisions on how to react to nearby items and nearbycreatures. 
      This intelligence has to be added in an extended class
+
