@@ -8,7 +8,7 @@ Survivor is een python terminal programma dat een arena toont met creatures die 
 ## Zelf een Creature coderen
 Het programma survivor.py gebruikt de **core library** met daarin de base class **Creature**.
 Als uitbreiding op de **Creature** class kan jij jouw eigen elite **MyCreature** class maken met allerlei slimmigheden. Je gebruikt daarbij de handige methods uit base **Creature** class en de informatie die je elke keer krijgt uit de omgeving van de arena.
-## Hoe maak je een creature van jouw class in survivor.py en hoe registreer je die?
+## Hoe maak je een creature van jouw class in survivor.py en hoe registreer je die in de arena?
 ```python
 from MyCreature import MyCreature
 
@@ -36,8 +36,13 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 * Het toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
 * Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
-     Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid stop je in de act-methode. 
-
+     Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid stop je in de act-methode.
+```python
+import core
+class MyCreature(core.Creature):
+# hierna komt jouw slimme code:
+    def act(nearCreatures, nearItems):
+```
 ## methodes die je kan gebruiken vanuit jouw extended class
 
 ### `__init__`(type: str, name: str, color: str, character: str)
