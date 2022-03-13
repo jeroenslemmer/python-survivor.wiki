@@ -43,7 +43,7 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 * Een wezen toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
 * Een wezen kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
-     Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid stop je in de act-methode.
+     Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid (logica) stop je in de code van de act-methode.
 ```python
 import core
 class MyCreature(core.Creature):
