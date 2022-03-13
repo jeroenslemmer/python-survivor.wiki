@@ -2,6 +2,7 @@
 An object of this class is a creature. What can a creature do?
 
 * It can act (turn-based) in an arena (Arena class).
+
 ...* it can walk and pick up items to provide it with attack, defense and health
 ...* it can see nearby items and nearby creatures and there position
 ...* it can hit other creatures at its position
