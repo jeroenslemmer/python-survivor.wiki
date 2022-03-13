@@ -168,3 +168,41 @@ Geeft de string terug die het object van de creature beschrijft
 def str(self):
     return 'Sire ' + self.name + ' the Magnificant' 
 ```
+## Arena Class
+Een object van deze class
+
+* is a closed playing field for creatures, sources and items
+
+    * can register and position:
+    * creatures (Creature class)
+    * sources (Source class) of items (Item Class) of certain types (ItemType class)
+#   
+#   - lets all creatures act turn based
+#
+#   - lets all sources act turn based to spawn new items
+#  
+#   - lets display:
+#       . the playing field with creatures and items
+#       . a log of the latest events
+#       . a overview of the status of the creatures
+#
+# ######## methods for public use:
+#
+#   __init__(width: int, height: int) 
+#     determines the dimensions at creation
+#
+#   registerCreature(creature: Creature):
+#     registers and positions a given creature
+#     
+#   registerSource(itemClass, chance: float)
+#     creates, registers and positions a source of given itemclass, with a given 
+#     chance of spawning a new item.
+#
+#   start()
+#     starts the play and display
+# 
+# ######## properties for public use:
+#
+#   width: int (width, horizontally of playing field of arena)
+#   height: int (height, vertically of playing field of arena)
+#   pause: Bool (should there be paused every turn of not)
