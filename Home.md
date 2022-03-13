@@ -18,8 +18,8 @@ arena.registerCreature(MyCreature(name='Hero', character='P'))
 
 ## Welke classes moet je gebruiken?
 
-* Creature class om te extenden 
-* Arena class voor handige informatie.
+* Creature class om te extenden naar jouw **MyCreature** class
+* Arena class voor het registreren van creatures en sources, voor handige info en voor het starten van de battle.
 
 ## Creature class
 Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
