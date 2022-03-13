@@ -35,7 +35,7 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 ## methodes die je kan gebruiken vanuit jouw extended class
 
 ### `__init__`(type: str, name: str, color: str, character: str)
-bepaalt de eigenschappen bij het maken van een Creature object
+Bepaalt de eigenschappen bij het maken van een Creature object
 #### Code voorbeeld
 ```python
 hero = MyCreature('knight','Ivanhoe','white','I')
@@ -84,20 +84,20 @@ Beweeg de creature naar rechts in de arena, pik eventuele items op.
 self.moveUp()
 ```
 ### hit(enemy: Creature)
-val een enemy aan als hij op dezelfde positie is als de creatue. De schade hangt af van de attack van de creature en defense van de enemy.
+Val een enemy aan als hij op dezelfde positie is als de creatue. De schade hangt af van de attack van de creature en defense van de enemy.
 #### Code voorbeeld
 ```python
 enemy = nearCreatures[x]
 self.hit(enemy)
 ```
 ### wait()
-doe niets en wacht af.
+Doe niets en wacht af.
 #### Code voorbeeld
 ```python
 self.wait()
 ```
 ### wander()
-loop in een willekeurige richting
+Loop in een willekeurige richting
 #### Code voorbeeld
 ```python
 self.wander()
@@ -117,19 +117,24 @@ object = nearbyCreature[x]
 self.moveFrom(object)
 ```
 ### hasPlan()
-geeft true terug (return True) als er acties gepland staan.
+Vraag of er nog acties waren gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
 #### Code voorbeeld
 ```python
 if self.hasPlan():
     self.wait()
 ```
+### clearPlan()
+Verwijder alle geplande acties.
+```python
+if self.hasPlan():
+    self.clearPlan()
+```
+### show() 
+Toon de creature in de arena met een character (symbool of letter)
+Moet teruggeven: 
 
-     removes all planned actions
-
-   show() <to be changed in extended class>
-     returns:
-       - the character of the creature that is displayed at its position in the arena
-       - the color of the creature that is displayed at its position in the arena
+* the character of the creature that is displayed at its position in the arena
+* the color of the creature that is displayed at its position in the arena
 
    __str__() <to be changed in extended class>
       returns the string of the object
