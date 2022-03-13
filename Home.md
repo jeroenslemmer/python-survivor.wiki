@@ -18,6 +18,8 @@ hero = MyCreature(name='Hero', character='P')
 ```
 ### Hoe registreer je jouw creature in de arena?
 ```python
+import core
+
 arena = core.Arena(15,15)
 arena.registerCreature(hero)
 ```
