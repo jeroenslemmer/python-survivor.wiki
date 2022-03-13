@@ -16,7 +16,12 @@ arena = core.Arena(15,15)
 arena.registerCreature(MyCreature(name='Hero', character='P'))
 ```
 
-## Wat is de Creature class?
+## Welke classes moet je gebruiken?
+
+* Creature class om te extenden 
+* Arena class voor handige informatie.
+
+## Creature class
 Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
 * Het kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het wezen wat te doen:
