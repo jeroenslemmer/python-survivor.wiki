@@ -40,12 +40,9 @@ bepaalt de eigenschappen bij het maken van een Creature object
 ```python
 hero = MyCreature('knight','Ivanhoe','white','I')
 ```
+### act(nearCreatures, nearItems) 
+**Deze method MOET je coderen om de creature slimmer te maken** Het bepaalt hoe de creature reageert met lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar een actie worden uitgevoerd per beurt.
 
-   act(nearCreatures, nearItems) <to be changed in extended class>
-     determines the action the creature takes at its turn: moving, hitting or waiting. 
-     A creature can plan more dan one action in a turn, but one turn can execute just one 
-     action at a time.
-   
      nearCreatures: the list of creatures in close proximity, sorted on distance
      nearItems: the list of items in close proximity, sorted on distance
 
