@@ -1,7 +1,7 @@
 ## Wat is python-survivor?
 
 ### Survivor is programmeren voor je leven!
-Survivor is een python terminal programma dat een arena toont met creatures die vechten voor hun leven. Met weapons, armors en healthpacks. Klaar voor de strijd. Hoe slimmer de code van de creature hoe meer kans op overleven. Codeer jouw eigen Creature Hero en win dit gevecht! Survivor is turn based!
+Survivor is een python terminal programma dat een arena toont met creatures (wezens) die vechten voor hun leven. Met weapons, armors en healthpacks. Klaar voor de strijd. Hoe slimmer de code van de creature hoe meer kans op overleven. Codeer jouw eigen Creature Hero en win dit gevecht! Survivor is turn based!
 #### **Bekijk het filmpje:**
 [![Filmpje van de arena](http://img.youtube.com/vi/gs_btWxNzVM/0.jpg)](http://www.youtube.com/watch?v=gs_btWxNzVM)
 
@@ -30,19 +30,19 @@ arena.registerCreature(hero)
 * Arena class voor het registreren van creatures en sources, voor handige info en voor het starten van de battle.
 
 ## Creature class
-Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
+Een object van deze class is een creature (wezen). Wat kan een creature doen?
 
-* Een wezen kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het wezen wat te doen:
+* Een creature kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het creature wat te doen:
 
     * het kan lopen en items: voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
-    * het kan nabije voorwerpen en nabije wezens zien en hun positie.
+    * het kan nabije voorwerpen en nabije creatures zien en hun positie.
 
-    * het kan andere wezens aanvallen bij een ontmoeting
+    * het kan andere creatures aanvallen bij een ontmoeting
    
-* Een wezen toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
+* Een creature toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
-* Een wezen kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
+* Een creature kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid (logica) stop je in de code van de act-methode.
 ```python
 import core
