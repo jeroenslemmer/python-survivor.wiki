@@ -136,7 +136,7 @@ object = nearbyCreature[x]
 self.moveFrom(object)
 ```
 ### hasPlan()
-Vraag of er nog acties waren gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
+Vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
 #### Code voorbeeld
 ```python
 if self.hasPlan():
