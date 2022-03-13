@@ -125,17 +125,27 @@ if self.hasPlan():
 ```
 ### clearPlan()
 Verwijder alle geplande acties.
+#### Code voorbeeld
 ```python
 if self.hasPlan():
     self.clearPlan()
 ```
 ### show() 
-Toon de creature in de arena met een character (symbool of letter)
+Geeft het character (symbool of letter) en de kleur terug van de creature zoals te tonen in de arena
 Moet teruggeven: 
 
-* the character of the creature that is displayed at its position in the arena
-* the color of the creature that is displayed at its position in the arena
-
-   __str__() <to be changed in extended class>
-      returns the string of the object
-
+* het character van de creature dat wordt getoond op zijn positie in de arena
+* the kleur van de creature dat wordt getoond op zijn positie in de arena
+#### Code voorbeeld
+```python
+def show(self):
+    if self.health < 4:
+        return 'R', 'red'
+```
+### \__str__() 
+Geeft de string terug die de status beschrijft van de creature in de arena.
+#### Code voorbeeld
+```python
+def show(self):
+    return self.name + ' met verborgen status' 
+```
