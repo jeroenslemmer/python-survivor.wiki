@@ -19,7 +19,7 @@ arena.registerCreature(MyCreature(name='Hero', character='P'))
 ## Wat is de Creature class?
 Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
-* Het kan reageren per beurt in de arena (Arena class). De reactie is gecodeerd in de **act** methode waar het besluit wat te doen:
+* Het kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het wezen wat te doen:
 
     * het kan lopen en voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
