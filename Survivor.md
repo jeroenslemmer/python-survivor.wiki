@@ -10,7 +10,8 @@ Het programma survivor.py gebruikt de **core library** met daarin de base class 
 Als uitbreiding op de **Creature** class kan jij jouw eigen elite **MyCreature** class maken met allerlei slimmigheden. Je gebruikt daarbij de handige methods uit base **Creature** class en de informatie die je elke keer krijgt uit de omgeving van de arena.
 ## Hoe maak je een creature van jouw class in survivor.py?
 ```python
-arena = core.Arena(15,15)
+from MyCreature import MyCreature
 
+arena = core.Arena(15,15)
 arena.registerCreature(MyCreature(name='Hero', character='P'))
 ```
