@@ -168,6 +168,14 @@ Geeft de string terug die het object van de creature beschrijft
 def str(self):
     return 'Sire ' + self.name + ' the Magnificant' 
 ```
+### Te gebruiken Creature properties:
+#### name: str --> naam
+#### type: type --> type
+#### x: int --> x-positie in arena
+#### y: int --> y-positie in arena
+#### attack: int --> aanvalskracht 
+#### defense: int --> verdedigingskracht
+#### health: int --> gezondheid, nul of minder betekent het einde!!
 ## Arena Class
 Een object van deze class
 
