@@ -16,7 +16,7 @@ from MyCreature import MyCreature
 hero = MyCreature(name='Hero', character='P')
 
 ```
-### Hoe maak je een creature van jouw class in survivor.py en hoe registreer je die in de arena?
+### Hoe registreer je jouw creature in de arena?
 ```python
 arena = core.Arena(15,15)
 arena.registerCreature(hero)
