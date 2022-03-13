@@ -34,7 +34,7 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
 ## methodes die je kan gebruiken vanuit jouw extended class
   
-### __init__(type: str, name: str, color: str, character: str)
+### ____init____(type: str, name: str, color: str, character: str)
 bepaalt de eigenschappen bij het maken van een Creature object
 #### Code voorbeeld
 ```python
