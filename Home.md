@@ -25,7 +25,7 @@ arena.registerCreature(hero)
 ## Creature class
 Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
-* Het kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het wezen wat te doen:
+* Een wezen kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het wezen wat te doen:
 
     * het kan lopen en items: voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
@@ -33,9 +33,9 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
     * het kan andere wezens aanvallen bij een ontmoeting
    
-* Het toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
+* Een wezen toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
-* Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
+* Een wezen kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid stop je in de act-methode.
 ```python
 import core
