@@ -1,7 +1,7 @@
 ## Wat is de Creature class?
 An object of this class is a creature.
 
-#### It can act (turn-based) in an arena (Arena class)
+#### It can act (turn-based) in an arena (Arena class). What can it do?
 
 - it can walk and pick up items to provide it with attack, defense and health
 - it can see nearby items and nearby creatures and there position
