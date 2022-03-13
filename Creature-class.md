@@ -1,5 +1,5 @@
 ## Wat is de Creature class?
-An object of this class is a creature. What can it do?
+An object of this class is a creature. What can a creature do?
 
 #### It can act (turn-based) in an arena (Arena class).
 
