@@ -49,14 +49,31 @@ hero = MyCreature('knight','Ivanhoe','white','I')
 * nearItems: de lijst van nabije items, gesorteerd op afstand.
 
 #### Aanroep
-Door de arena aan het begin van een beurt.
+act() wordt automatisch aangeroepen door de arena aan het begin van een beurt. 
 
 ### moveRight()
 Beweeg de creature naar rechts in de arena, pik eventuele items op.
- 
-#### Code voorbeeld (te gebuiken vanuit de methode act)
+#### Code voorbeeld (vanuit de methode act)
+```python 
+self.moveRight()
+```
+### moveLeft()
+Beweeg de creature naar links in de arena, pik eventuele items op.
+#### Code voorbeeld (vanuit de methode act)
 ```python 
 self.moveLeft()
+```
+### moveDown()
+Beweeg de creature naar beneden in de arena, pik eventuele items op.
+#### Code voorbeeld (vanuit de methode act)
+```python 
+self.moveDown()
+```
+### moveUp()
+Beweeg de creature naar rechts in de arena, pik eventuele items op.
+#### Code voorbeeld (vanuit de methode act)
+```python 
+self.moveUp()
 ```
      moves the creature to the left in the arena, picking up items
 
