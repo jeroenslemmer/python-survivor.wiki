@@ -17,18 +17,18 @@ arena.registerCreature(MyCreature(name='Hero', character='P'))
 ```
 
 ## Wat is de Creature class?
-Een object van deze class is een creature. Wat kan een creature doen?
+Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
 * Het kan reageren per beurt in de arena (Arena class).
 
     * het kan lopen en voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
-    * het kan nabije voorwerpen en nabije creatures zien en hun positie.
+    * het kan nabije voorwerpen en nabije wezens zien en hun positie.
 
-    * het kan andere creatures aanvallen bij een ontmoeting
+    * het kan andere wezens aanvallen bij een ontmoeting
    
-* Het toont eigenschappen zoals: positie, naam, aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
+* Het toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
-* Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en creatures. 
+* Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet nog worden toegevoegd.
 
