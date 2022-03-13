@@ -19,7 +19,7 @@ arena.registerCreature(MyCreature(name='Hero', character='P'))
 ## Wat is de Creature class?
 Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
-* Het kan reageren per beurt in de arena (Arena class).
+* Het kan reageren per beurt in de arena (Arena class). De reactie is gecodeerd in de **act** methode
 
     * het kan lopen en voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
@@ -30,5 +30,59 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 * Het toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
 * Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
-     Deze slimheid moet nog worden gecodeerd in een uitgebreide (extended) class!
+     Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid stop je in de act-methode. 
+
+### methodes die je kan gebruiken vanuit jouw extende class
+  
+    * __init__(type: str, name: str, color: str, character: str)
+
+   act(nearCreatures, nearItems) <to be changed in extended class>
+     determines the action the creature takes at its turn: moving, hitting or waiting. 
+     A creature can plan more dan one action in a turn, but one turn can execute just one 
+     action at a time.
+   
+     nearCreatures: the list of creatures in close proximity, sorted on distance
+     nearItems: the list of items in close proximity, sorted on distance
+
+   moveRight()
+     moves the creature to the right in the arena, picking up items
+     
+   moveLeft()
+     moves the creature to the left in the arena, picking up items
+
+   moveUp()
+     moves the creature to the top in the arena, picking up items
+ 
+   moveDown()
+     moves the creature to the bottom in the arena, picking up items
+
+   hit(enemy: Creature)
+     lets the creature hit an enemy (opponent) at the same position. Damage depends
+     on the attack of the creature and on the defense of the opponent.
+   
+   wait()
+     do nothing and see what happens
+
+   wander()
+     move in a random direction
+
+   moveTo(object)
+     calculates a direction towards an object and moves accordingly
+
+   moveFrom(object)
+     calculates a direction away from an object and moves accordingly
+
+   hasPlan()
+     returns true if actions are already planned
+
+   clearPlan()
+     removes all planned actions
+
+   show() <to be changed in extended class>
+     returns:
+       - the character of the creature that is displayed at its position in the arena
+       - the color of the creature that is displayed at its position in the arena
+
+   __str__() <to be changed in extended class>
+      returns the string of the object
 
