@@ -43,6 +43,7 @@ class MyCreature(core.Creature):
 # hierna komt jouw slimme code:
     def act(nearCreatures, nearItems):
 ```
+enzovoort...
 ## methodes die je kan gebruiken vanuit jouw extended class
 
 ### `__init__`(type: str, name: str, color: str, character: str)
