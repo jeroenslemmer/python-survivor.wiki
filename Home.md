@@ -61,53 +61,62 @@ act() wordt automatisch aangeroepen door de arena aan het begin van elke beurt.
 
 ### moveRight()
 Beweeg de creature naar rechts in de arena, pik eventuele items op.
-#### Code voorbeeld (vanuit de methode act)
+#### Code voorbeeld
 ```python 
 self.moveRight()
 ```
 ### moveLeft()
 Beweeg de creature naar links in de arena, pik eventuele items op.
-#### Code voorbeeld (vanuit de methode act)
+#### Code voorbeeld
 ```python 
 self.moveLeft()
 ```
 ### moveDown()
 Beweeg de creature naar beneden in de arena, pik eventuele items op.
-#### Code voorbeeld (vanuit de methode act)
+#### Code voorbeeld
 ```python 
 self.moveDown()
 ```
 ### moveUp()
 Beweeg de creature naar rechts in de arena, pik eventuele items op.
-#### Code voorbeeld (vanuit de methode act)
+#### Code voorbeeld
 ```python 
 self.moveUp()
 ```
-     moves the creature to the left in the arena, picking up items
-
-   moveUp()
-     moves the creature to the top in the arena, picking up items
- 
-   moveDown()
-     moves the creature to the bottom in the arena, picking up items
-
-   hit(enemy: Creature)
-     lets the creature hit an enemy (opponent) at the same position. Damage depends
-     on the attack of the creature and on the defense of the opponent.
-   
-   wait()
-     do nothing and see what happens
-
-   wander()
-     move in a random direction
-
-   moveTo(object)
-     calculates a direction towards an object and moves accordingly
-
-   moveFrom(object)
-     calculates a direction away from an object and moves accordingly
-
-   hasPlan()
+### hit(enemy: Creature)
+val een enemy aan als hij op dezelfde positie is als de creatue. De schade hangt af van de attack van de creature en defense van de enemy.
+#### Code voorbeeld
+```python
+enemy = nearCreatures[x]
+self.hit(enemy)
+```
+### wait()
+doe niets en wacht af.
+#### Code voorbeeld
+```python
+self.wait()
+```
+### wander()
+loop in een willekeurige richting
+#### Code voorbeeld
+```python
+self.wander()
+```
+### moveTo(object)
+Loop in de richting van een object (item of creature)
+#### Code voorbeeld
+```python
+object = nearbyItems[x]
+self.moveTo(object)
+```
+### moveFrom(object)
+Loop weg van een object (item of creature)
+#### Code voorbeeld
+```python
+object = nearbyCreature[x]
+self.moveFrom(object)
+```
+ hasPlan()
      returns true if actions are already planned
 
    clearPlan()
