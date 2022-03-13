@@ -116,10 +116,14 @@ Loop weg van een object (item of creature)
 object = nearbyCreature[x]
 self.moveFrom(object)
 ```
- hasPlan()
-     returns true if actions are already planned
+### hasPlan()
+geeft true terug (return True) als er acties gepland staan.
+#### Code voorbeeld
+```python
+if self.hasPlan():
+    self.wait()
+```
 
-   clearPlan()
      removes all planned actions
 
    show() <to be changed in extended class>
