@@ -21,7 +21,7 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 
 * Het kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het wezen wat te doen:
 
-    * het kan lopen en voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
+    * het kan lopen en items: voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
 
     * het kan nabije voorwerpen en nabije wezens zien en hun positie.
 
@@ -44,14 +44,20 @@ hero = MyCreature('knight','Ivanhoe','white','I')
 **Deze method MOET je coderen om de creature slimmer te maken**. Het bepaalt hoe de creature reageert met lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar een actie worden uitgevoerd per beurt.
 #### Parameters:
 
-* nearCreatures: the list of creatures in close proximity, sorted on distance
+* nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
 
-* nearItems: the list of items in close proximity, sorted on distance
+* nearItems: de lijst van nabije items, gesorteerd op afstand.
 
-   moveRight()
-     moves the creature to the right in the arena, picking up items
-     
-   moveLeft()
+#### Aanroep
+Door de arena aan het begin van een beurt.
+
+### moveRight()
+Beweeg de creature naar rechts in de arena, pik eventuele items op.
+ 
+#### Code voorbeeld (te gebuiken vanuit de methode act)
+```python 
+self.moveLeft()
+```
      moves the creature to the left in the arena, picking up items
 
    moveUp()
