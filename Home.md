@@ -5,7 +5,7 @@ Survivor is een python terminal programma dat een arena toont met creatures die 
 #### **Bekijk het filmpje:**
 [![Filmpje van de arena](http://img.youtube.com/vi/gs_btWxNzVM/0.jpg)](http://www.youtube.com/watch?v=gs_btWxNzVM)
 
-## Zelf een Creature coderen
+## Zelf een superieure Creature coderen
 Het programma survivor.py gebruikt de **core library** met daarin de base class **Creature**.
 Als uitbreiding op de **Creature** class kan jij jouw eigen elite **MyCreature** class maken met allerlei slimmigheden. Je gebruikt daarbij de handige methods uit base **Creature** class en de informatie die je elke keer krijgt uit de omgeving van de arena.
 
