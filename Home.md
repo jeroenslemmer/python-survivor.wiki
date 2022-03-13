@@ -32,9 +32,14 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 * Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid stop je in de act-methode. 
 
-### methodes die je kan gebruiken vanuit jouw extende class
+## methodes die je kan gebruiken vanuit jouw extended class
   
-    * __init__(type: str, name: str, color: str, character: str)
+### __init__(type: str, name: str, color: str, character: str)
+bepaalt de eigenschappen bij het maken van een Creature object
+#### Code voorbeeld
+```python
+hero = MyCreature('knight','Ivanhoe','white','I')
+```
 
    act(nearCreatures, nearItems) <to be changed in extended class>
      determines the action the creature takes at its turn: moving, hitting or waiting. 
