@@ -1,8 +1,10 @@
 ## Wat is python-survivor?
 
 ### Survivor is programmeren voor je leven!
-Survivor is een python terminal programma dat een arena toont met creatures die vechten voor hun leven. Met weapons, armors en healthpacks. Klaar voor de strijd. Hoe slimmer de code van de creature hoe meer kans op overleven. Maak jouw eigen Hero Creature en win dit gevecht!
+Survivor is een python terminal programma dat een arena toont met creatures die vechten voor hun leven. Met weapons, armors en healthpacks. Klaar voor de strijd. Hoe slimmer de code van de creature hoe meer kans op overleven. Codeer jouw eigen Creature Hero en win dit gevecht!
 #### **Bekijk het filmpje:**
 [![Filmpje van de arena](http://img.youtube.com/vi/gs_btWxNzVM/0.jpg)](http://www.youtube.com/watch?v=gs_btWxNzVM)
 
+## Zelf een Creature coderen
+Bij python-survivor zit een survivor.py en **core library** met een base class **Creature**
 Jij kunt jouw eigen Creature class extenden met allerlei slimmigheden. Je kunt gebruik maken van handige methods uit base Creature class en de informatie die je krijgt uit jouw arena.
