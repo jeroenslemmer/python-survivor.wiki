@@ -30,5 +30,5 @@ Een object van deze class is een creature: een wezen. Wat kan een wezen doen?
 * Het toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
 * Het kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
-     Deze slimheid moet nog worden toegevoegd.
+     Deze slimheid moet nog worden gecodeerd in een uitgebreide (extended) class!
 
