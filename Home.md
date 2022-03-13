@@ -193,7 +193,7 @@ Registreer een creature en plaatst het random in het slagveld
     arena.registerCreature(hero)
 ```
 ### registerSource(itemClass, chance: float)
-Registreer een source en plaatst het random verspreid in het slagveld.
+Registreer een source en plaats het random verspreid in het slagveld.
 #### Parameters
 * itemClass -> core.HealthPack, core.Weapon of core.Armor
 * chance -> kans op een nieuw item
