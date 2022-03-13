@@ -9,8 +9,8 @@ An object of this class is a creature. What can a creature do?
 
     * it can hit other creatures at its position
    
-* It exposes certain properties as: position (x,y), name, attack, defense and health
+* It exposes certain properties as: x, y, name, attack, defense and health
    
-* It can not make good decisions on how to react to nearby items and nearbycreatures. 
+* It can not make good decisions on how to react to nearby items and nearby creatures. 
      This intelligence has to be added in an extended class
 
