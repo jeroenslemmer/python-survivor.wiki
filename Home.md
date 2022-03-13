@@ -49,6 +49,7 @@ import core
 class MyCreature(core.Creature):
 # hierna komt jouw slimme code:
     def act(nearCreatures, nearItems):
+        self.wander() # nog niet erg slim, maar goed!
 ```
 enzovoort...
 ## methodes die je kan gebruiken vanuit jouw extended class
