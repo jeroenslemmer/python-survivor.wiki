@@ -42,7 +42,7 @@ Een object van deze class is een creature (wezen). Wat kan een creature doen?
    
 * Een creature toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
    
-* Een creature kan niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
+* Een creature kan van zich zelf nog niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid (logica) stop je in de code van de act-methode.
 ```python
 import core
