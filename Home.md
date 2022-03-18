@@ -61,7 +61,7 @@ Bepaalt de eigenschappen bij het maken van een Creature object
 hero = MyCreature('knight','Ivanhoe','white','I')
 ```
 ### act(nearCreatures, nearItems) 
-**Deze method MOET je coderen om de creature slimmer te maken**. Het bepaalt hoe de creature reageert met acties zoals lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar één actie worden uitgevoerd per beurt. act() wordt automatisch aangeroepen door de arena aan het begin van elke beurt. 
+**Deze method MOET je coderen om de creature slimmer te maken**. Het bepaalt hoe de creature reageert met acties zoals lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar één actie worden uitgevoerd per beurt. Methode act() wordt automatisch aangeroepen door de arena aan het begin van elke beurt. 
 #### Parameters:
 
 * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
