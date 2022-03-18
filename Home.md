@@ -101,7 +101,7 @@ Beweeg de creature naar rechts in de arena, pik eventuele items op.
 self.moveUp()
 ```
 ### hit(enemy: Creature)
-Val een enemy aan als hij op dezelfde positie is als de creature. De schade hangt af van de attack van de creature en defense van de enemy.
+Val een enemy aan als hij op dezelfde positie is als de creature. De schade hangt af van de attack van de creature en defense van de enemy. Aanvallen kost wel aanvalskracht (attack), dus zorg dat je gelijk raak slaat.
 #### Code voorbeeld
 ```python
 enemy = nearCreatures[x]
