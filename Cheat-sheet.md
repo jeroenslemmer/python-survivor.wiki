@@ -1,9 +1,9 @@
-### Hoe maak je een creature van jouw class in survivor.py?
+#### Hoe maak je een creature van jouw class in survivor.py?
 ```python
 from MyCreature import MyCreature
 hero = MyCreature(name='Hero', character='P')
 ```
-### Hoe registreer je jouw creature in de arena?
+#### Hoe registreer je jouw creature in de arena?
 ```python
 import core
 arena = core.Arena(15,15)
@@ -54,45 +54,23 @@ def moveUp(self) # beweeg de creature naar omhoog in de arena, pik eventuele ite
 ```python
 def hit(self, enemy: Creature) val een enemy aan als hij op dezelfde positie is als de creature.
 ```
-### wait()
-Doe niets en wacht af.
-#### Code voorbeeld
 ```python
-self.wait()
+def wait(self) # doe niets en wacht af.
 ```
-### wander()
-Loop in een willekeurige richting
-#### Code voorbeeld
 ```python
-self.wander()
+def wander(self) # loop in een willekeurige richting
 ```
-### moveTo(object)
-Loop in de richting van een object (item of creature)
-#### Code voorbeeld
 ```python
-object = nearbyItems[x]
-self.moveTo(object)
+def moveTo(self, object) # loop in de richting van een object (item of creature)
 ```
-### moveFrom(object)
-Loop weg van een object (item of creature)
-#### Code voorbeeld
 ```python
-object = nearbyCreature[x]
-self.moveFrom(object)
+def moveFrom(self, object) # loop weg van een object (item of creature)
 ```
-### hasPlan()
-Vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
-#### Code voorbeeld
 ```python
-if self.hasPlan():
-    self.wait()
+def hasPlan(self) # vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
 ```
-### clearPlan()
-Verwijder alle geplande acties.
-#### Code voorbeeld
 ```python
-if self.hasPlan():
-    self.clearPlan()
+def clearPlan(self) # verwijder alle geplande acties.
 ```
 ### show() 
 Geeft het character (symbool of letter) en de kleur terug van de creature zoals te tonen in de arena
