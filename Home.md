@@ -95,7 +95,7 @@ Beweeg de creature naar beneden in de arena, pik eventuele items op.
 self.moveDown()
 ```
 ### moveUp()
-Beweeg de creature naar rechts in de arena, pik eventuele items op.
+Beweeg de creature naar boven in de arena, pik eventuele items op.
 #### Code voorbeeld
 ```python 
 self.moveUp()
