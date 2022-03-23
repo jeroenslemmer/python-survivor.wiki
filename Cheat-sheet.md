@@ -22,8 +22,9 @@ class MyCreature(core.Creature):
 ```python
 def __init__(type: str, name: str, color: str, character: str) # bepaalt de eigenschappen van een Creature object
 ```
-##### act(nearCreatures, nearItems) --> deze methode uitbreiden om jouw creature slimmer te laten reageren
-###### Parameters:
+```python
+def act(nearCreatures, nearItems) # deze methode uitbreiden om jouw creature slimmer te laten reageren
+**Parameters:**
 
 * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
 * nearItems: de lijst van nabije items, gesorteerd op afstand.
