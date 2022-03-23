@@ -30,7 +30,7 @@ def act(nearCreatures, nearItems) # deze methode uitbreiden om jouw creature sli
 * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
 * nearItems: de lijst van nabije items, gesorteerd op afstand.
 
-#### Code voorbeeld:
+##### Code voorbeeld:
 ```python
     def act(self, nearCreatures, nearItems):
       if len(nearCreatures) > 0 and self.attack > 0 and \ 
@@ -39,14 +39,12 @@ def act(nearCreatures, nearItems) # deze methode uitbreiden om jouw creature sli
       else:
         self.wander()
 ```
-### moveRight()
-Beweeg de creature naar rechts in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveRight()
+```python
+def moveRight(self) # beweeg de creature naar rechts in de arena, pik eventuele items op.
 ```
-### moveLeft()
-Beweeg de creature naar links in de arena, pik eventuele items op.
+```python
+def moveLeft(self) # beweeg de creature naar links in de arena, pik eventuele items op.
+```
 #### Code voorbeeld
 ```python 
 self.moveLeft()
