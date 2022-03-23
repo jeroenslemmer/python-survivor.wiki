@@ -24,6 +24,7 @@ def __init__(type: str, name: str, color: str, character: str) # bepaalt de eige
 ```
 ```python
 def act(nearCreatures, nearItems) # deze methode uitbreiden om jouw creature slimmer te laten reageren
+```
 **Parameters:**
 
 * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
