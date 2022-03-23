@@ -1,16 +1,16 @@
-## Hoe maak je een creature van jouw class in survivor.py?
+### Hoe maak je een creature van jouw class in survivor.py?
 ```python
 from MyCreature import MyCreature
 hero = MyCreature(name='Hero', character='P')
 ```
-## Hoe registreer je jouw creature in de arena?
+### Hoe registreer je jouw creature in de arena?
 ```python
 import core
 arena = core.Arena(15,15)
 arena.registerCreature(hero)
 ```
-## Creature
-### Hoe leid je mijn MyCreature (extended) class af van de core.Creature class
+### Creature
+#### Hoe leid je mijn MyCreature (extended) class af van de core.Creature class
 ```python
 import core
 class MyCreature(core.Creature):
@@ -18,15 +18,13 @@ class MyCreature(core.Creature):
     def act(nearCreatures, nearItems):
         self.wander() # nog niet erg slim, maar goed!
 ```
-### methodes die je kan gebruiken vanuit jouw extended class
-#### `__init__`(type: str, name: str, color: str, character: str) --> bepaalt de eigenschappen bij het maken van een Creature object
+#### methodes die je kan gebruiken vanuit jouw extended class
+##### `__init__`(type: str, name: str, color: str, character: str) --> bepaalt de eigenschappen bij het maken van een Creature object
 
-### act(nearCreatures, nearItems) 
-**Deze method MOET je coderen om de creature slimmer te maken**. Het bepaalt hoe de creature reageert met acties zoals lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar één actie worden uitgevoerd per beurt. Methode act() wordt automatisch aangeroepen door de arena aan het begin van elke beurt. 
-#### Parameters:
+##### act(nearCreatures, nearItems) --> deze methode uitbreiden om jouw creature slimmer te laten reageren
+###### Parameters:
 
 * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
-
 * nearItems: de lijst van nabije items, gesorteerd op afstand.
 
 #### Code voorbeeld:
