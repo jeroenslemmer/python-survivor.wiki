@@ -49,17 +49,10 @@ def moveLeft(self) # beweeg de creature naar links in de arena, pik eventuele it
 def moveDown(self) # beweeg de creature naar beneden in de arena, pik eventuele items op.
 ```
 ```python
-def moveUp(self # beweeg de creature naar omhoog in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveUp()
+def moveUp(self) # beweeg de creature naar omhoog in de arena, pik eventuele items op.
 ```
-### hit(enemy: Creature)
-Val een enemy aan als hij op dezelfde positie is als de creature. De schade hangt af van de attack van de creature en defense van de enemy. Aanvallen kost wel aanvalskracht (attack), dus zorg dat je gelijk raak slaat.
-#### Code voorbeeld
 ```python
-enemy = nearCreatures[x]
-self.hit(enemy)
+def hit(self, enemy: Creature) val een enemy aan als hij op dezelfde positie is als de creature.
 ```
 ### wait()
 Doe niets en wacht af.
