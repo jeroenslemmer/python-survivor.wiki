@@ -20,7 +20,7 @@ class MyCreature(core.Creature):
 ```
 #### methodes die je kan gebruiken vanuit jouw extended class
 ```python
-def __init__(type: str, name: str, color: str, character: str) # bepaalt de eigenschappen bij het maken van een Creature object
+def __init__(type: str, name: str, color: str, character: str) # bepaalt de eigenschappen van een Creature object
 ```
 ##### act(nearCreatures, nearItems) --> deze methode uitbreiden om jouw creature slimmer te laten reageren
 ###### Parameters:
