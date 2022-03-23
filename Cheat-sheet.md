@@ -19,8 +19,9 @@ class MyCreature(core.Creature):
         self.wander() # nog niet erg slim, maar goed!
 ```
 #### methodes die je kan gebruiken vanuit jouw extended class
-##### `__init__`(type: str, name: str, color: str, character: str) --> bepaalt de eigenschappen bij het maken van een Creature object
-
+```python
+##### `__init__`(type: str, name: str, color: str, character: str) # bepaalt de eigenschappen bij het maken van een Creature object
+```
 ##### act(nearCreatures, nearItems) --> deze methode uitbreiden om jouw creature slimmer te laten reageren
 ###### Parameters:
 
