@@ -10,7 +10,7 @@ arena = core.Arena(15,15)
 arena.registerCreature(hero)
 ```
 ## Creature
-### Hoe leid ik mijn MyCreature class af van de core.Creature class
+### Hoe leid je mijn MyCreature (extended) class af van de core.Creature class
 ```python
 import core
 class MyCreature(core.Creature):
@@ -18,9 +18,7 @@ class MyCreature(core.Creature):
     def act(nearCreatures, nearItems):
         self.wander() # nog niet erg slim, maar goed!
 ```
-enzovoort...
 ### methodes die je kan gebruiken vanuit jouw extended class
-
 #### `__init__`(type: str, name: str, color: str, character: str) --> bepaalt de eigenschappen bij het maken van een Creature object
 
 ### act(nearCreatures, nearItems) 
