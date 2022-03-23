@@ -10,25 +10,7 @@ arena = core.Arena(15,15)
 arena.registerCreature(hero)
 ```
 ## Creature
-
-* Creature class die jij extendt naar jouw **MyCreature** class
-* Arena class voor het registreren van creatures en sources, voor handige info en voor het starten van de battle.
-
-## Creature class
-Een object van deze class is een creature (wezen). Wat kan een creature doen?
-
-* Een creature kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het creature wat te doen:
-
-    * het kan lopen en items: voorwerpen oppikken ten behoeve van aanval, verdediging of gezondheid.
-
-    * het kan nabije voorwerpen en nabije creatures zien en hun positie.
-
-    * het kan andere creatures aanvallen bij een ontmoeting
-   
-* Een creature toont eigenschappen zoals: positie (x en y), naam (name), aanvalskracht (attack), verdedigingskracht (defense) en gezondheid (health)
-   
-* Een creature kan van zich zelf nog niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
-     Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid (logica) stop je in de code van de act-methode.
+### Hoe leid ik mijn MyCreature class af van de core.Creature class
 ```python
 import core
 class MyCreature(core.Creature):
@@ -37,14 +19,10 @@ class MyCreature(core.Creature):
         self.wander() # nog niet erg slim, maar goed!
 ```
 enzovoort...
-## methodes die je kan gebruiken vanuit jouw extended class
+### methodes die je kan gebruiken vanuit jouw extended class
 
-### `__init__`(type: str, name: str, color: str, character: str)
-Bepaalt de eigenschappen bij het maken van een Creature object
-#### Code voorbeeld
-```python
-hero = MyCreature('knight','Ivanhoe','white','I')
-```
+#### `__init__`(type: str, name: str, color: str, character: str) --> bepaalt de eigenschappen bij het maken van een Creature object
+
 ### act(nearCreatures, nearItems) 
 **Deze method MOET je coderen om de creature slimmer te maken**. Het bepaalt hoe de creature reageert met acties zoals lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar één actie worden uitgevoerd per beurt. Methode act() wordt automatisch aangeroepen door de arena aan het begin van elke beurt. 
 #### Parameters:
