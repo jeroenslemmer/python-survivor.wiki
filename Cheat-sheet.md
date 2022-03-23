@@ -45,18 +45,11 @@ def moveRight(self) # beweeg de creature naar rechts in de arena, pik eventuele 
 ```python
 def moveLeft(self) # beweeg de creature naar links in de arena, pik eventuele items op.
 ```
-#### Code voorbeeld
-```python 
-self.moveLeft()
+```python
+def moveDown(self) # beweeg de creature naar beneden in de arena, pik eventuele items op.
 ```
-### moveDown()
-Beweeg de creature naar beneden in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveDown()
-```
-### moveUp()
-Beweeg de creature naar rechts in de arena, pik eventuele items op.
+```python
+def moveUp(self # beweeg de creature naar omhoog in de arena, pik eventuele items op.
 #### Code voorbeeld
 ```python 
 self.moveUp()
