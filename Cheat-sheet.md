@@ -57,7 +57,7 @@ self.moveUp() # beweeg de creature naar omhoog in de arena, pik eventuele items 
 self.hit(enemy) val een enemy aan als hij op dezelfde positie is als de creature.
 ```
 ```python
-def wait(self) # doe niets en wacht af.
+self.wait() # doe niets en wacht af.
 ```
 ```python
 self.wander() # loop in een willekeurige richting
