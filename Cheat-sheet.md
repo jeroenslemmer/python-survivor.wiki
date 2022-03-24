@@ -72,7 +72,7 @@ self.moveFrom(object) # loop weg van een object (item of creature)
 self.hasPlan() # vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
 ```
 ```python
-def clearPlan(self) # verwijder alle geplande acties.
+self.clearPlan() # verwijder alle geplande acties.
 ```
 ### show() 
 Geeft het character (symbool of letter) en de kleur terug van de creature zoals te tonen in de arena
