@@ -32,15 +32,24 @@ def act(self, nearCreatures, nearItems): # deze methode uitbreiden om jouw creat
 
 ##### Code voorbeeld:
 ```python
-    def act(self, nearCreatures, nearItems):
-      if len(nearCreatures) > 0 and self.attack > 0 and \ 
-        nearCreatures[0].x == self.x and nearCreatures[0].y == self.y:
-        self.hit(nearCreatures[0])
-      else:
-        self.wander()
+def act(self, nearCreatures, nearItems):
+  if len(nearCreatures) > 0 and self.attack > 0 and \ 
+    nearCreatures[0].x == self.x and nearCreatures[0].y == self.y:
+    self.hit(nearCreatures[0])
+  else:
+    self.wander()
+```
+```python
+def __str__(self) # geef beschrijving van de creature terug (string)
+```
+#### Code voorbeeld
+```python
+def __str__(self): 
+    return 'Sire ' + self.name + ' the Magnificant' 
 ```
 ```python
 def show(self): # geef het character en de kleur terug van de creature in arena
+```
 Moet teruggeven: 
 
 * het character van de creature dat wordt getoond op zijn positie in de arena
@@ -50,14 +59,6 @@ Moet teruggeven:
 def show(self):
     if self.health < 4:
         return 'R', 'red'
-```
-```python
-def __str__(self) # geef beschrijving van de creature terug (string)
-```
-#### Code voorbeeld
-```python
-def __str__(self): 
-    return 'Sire ' + self.name + ' the Magnificant' 
 ```
 #### Methodes vanuit de act() methode aan te roepen:
 ```python
