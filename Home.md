@@ -11,7 +11,7 @@ Als uitbreiding op de **Creature** class kan jij jouw eigen elite **MyCreature**
 
 ## Welke classes moet je gebruiken?
 
-* Creature class die jij extendt naar jouw **MyCreature** class
+* Creature class die jij uitbreidt (extend) naar jouw **MyCreature** class
 * Arena class voor het registreren van creatures en sources, voor handige info en voor het starten van de battle.
 * Item class, waarvan afgeleid: Weapon, Armor en HealthPack waarvan je items kan oppikken in de arena
 
