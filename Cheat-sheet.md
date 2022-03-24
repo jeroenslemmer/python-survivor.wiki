@@ -9,7 +9,7 @@ import core
 arena = core.Arena(15,15)
 arena.registerCreature(hero)
 ```
-### Creature
+### Creature class
 #### Hoe leid je mijn MyCreature (extended) class af van de core.Creature class
 ```python
 import core
@@ -18,7 +18,7 @@ class MyCreature(core.Creature):
     def act(nearCreatures, nearItems):
         self.wander() # nog niet erg slim, maar goed!
 ```
-#### methodes die je kan uitbreiden/aanpassen binnen jouw extended class
+#### methodes die je kunt uitbreiden/aanpassen binnen jouw extended class
 ```python
 def __init__(self, type: str, name: str, color: str, character: str): # zet eigenschappen van Creature 
 ```
@@ -103,15 +103,15 @@ creature.attack # aanvalskracht
 creature.defense # verdedigingskracht
 creature.health # gezondheid, nul of minder betekent dood!!
 ```
-### Item Class (Weapon, Armor, HealthPack)
+### Item class (Weapon, Armor, HealthPack)
 #### Te lezen Creature properties (eigenschappen)
 ```python
 item.type # ItemType.WEAPON of ItemType.ARMOR of ItemType.HEALTHPACK
 item.x # x-positie in arena
 item.y # y-positie in arena
 ```
-### Arena Class
-#### methodes die je kan gebruiken:
+### Arena class
+#### methodes die je kunt gebruiken:
 ```python
 arena = Arena(30,30) # maak een arena met breedte en hoogte van het slagveld
 ```
