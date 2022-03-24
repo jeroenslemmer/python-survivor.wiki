@@ -68,18 +68,18 @@ class MyCreature(core.Creature):
     def act(nearCreatures, nearItems):
         self.wander() # nog niet erg slim, maar goed!
 ```
-#### methodes die je kunt uitbreiden/aanpassen binnen jouw extended class
+#### Methodes die je kunt uitbreiden/aanpassen binnen jouw extended class
 ```python
 def __init__(self, type: str, name: str, color: str, character: str): # zet eigenschappen van Creature 
 ```
 ```python
 def act(self, nearCreatures, nearItems): # deze methode uitbreiden om jouw creature slimmer te laten reageren
 ```
-parameters:
+  parameters:
 
-* nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
-* nearItems: de lijst van nabije items, gesorteerd op afstand.
-voorbeeld:
+    * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
+    * nearItems: de lijst van nabije items, gesorteerd op afstand.
+  voorbeeld:
 ```python
 def act(self, nearCreatures, nearItems):
   if len(nearCreatures) > 0 and self.attack > 0 and \ 
@@ -91,7 +91,7 @@ def act(self, nearCreatures, nearItems):
 ```python
 def __str__(self) # geef beschrijving van de creature terug (string)
 ```
-voorbeeld:
+  voorbeeld:
 ```python
 def __str__(self): 
     return 'Sire ' + self.name + ' the Magnificant' 
@@ -99,11 +99,11 @@ def __str__(self):
 ```python
 def show(self): # geef het character en de kleur terug van de creature in arena
 ```
-moet teruggeven: 
+  show() moet teruggeven: 
 
-* het character van de creature dat wordt getoond op zijn positie in de arena
-* de kleur van de creature dat wordt getoond op zijn positie in de arena
-voorbeeld:
+    * het character van de creature dat wordt getoond op zijn positie in de arena
+    * de kleur van de creature dat wordt getoond op zijn positie in de arena
+  voorbeeld:
 ```python
 def show(self):
     if self.health < 4:
