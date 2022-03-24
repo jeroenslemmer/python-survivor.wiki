@@ -18,12 +18,12 @@ class MyCreature(core.Creature):
     def act(nearCreatures, nearItems):
         self.wander() # nog niet erg slim, maar goed!
 ```
-#### methodes die je kan gebruiken vanuit jouw extended class
+#### methodes die je kan gebruiken binnen jouw extended class
 ```python
-def __init__(type: str, name: str, color: str, character: str) # bepaalt de eigenschappen van een Creature object
+def __init__(self, type: str, name: str, color: str, character: str) # bepaalt de eigenschappen van een Creature object
 ```
 ```python
-def act(nearCreatures, nearItems) # deze methode uitbreiden om jouw creature slimmer te laten reageren
+def act(self, nearCreatures, nearItems) # deze methode uitbreiden om jouw creature slimmer te laten reageren
 ```
 **Parameters:**
 
@@ -39,35 +39,37 @@ def act(nearCreatures, nearItems) # deze methode uitbreiden om jouw creature sli
       else:
         self.wander()
 ```
+
+##### Vanuit de act methode aan te roepen:
 ```python
-def moveRight(self) # beweeg de creature naar rechts in de arena, pik eventuele items op.
+self.moveRight() # beweeg de creature naar rechts in de arena, pik eventuele items op.
 ```
 ```python
-def moveLeft(self) # beweeg de creature naar links in de arena, pik eventuele items op.
+self.moveLeft() # beweeg de creature naar links in de arena, pik eventuele items op.
 ```
 ```python
-def moveDown(self) # beweeg de creature naar beneden in de arena, pik eventuele items op.
+self.moveDown() # beweeg de creature naar beneden in de arena, pik eventuele items op.
 ```
 ```python
-def moveUp(self) # beweeg de creature naar omhoog in de arena, pik eventuele items op.
+self.moveUp() # beweeg de creature naar omhoog in de arena, pik eventuele items op.
 ```
 ```python
-def hit(self, enemy: Creature) val een enemy aan als hij op dezelfde positie is als de creature.
+self.hit(enemy) val een enemy aan als hij op dezelfde positie is als de creature.
 ```
 ```python
 def wait(self) # doe niets en wacht af.
 ```
 ```python
-def wander(self) # loop in een willekeurige richting
+self.wander() # loop in een willekeurige richting
 ```
 ```python
-def moveTo(self, object) # loop in de richting van een object (item of creature)
+self.moveTo(object) # loop in de richting van een object (item of creature)
 ```
 ```python
-def moveFrom(self, object) # loop weg van een object (item of creature)
+self.moveFrom(object) # loop weg van een object (item of creature)
 ```
 ```python
-def hasPlan(self) # vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
+self.hasPlan() # vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
 ```
 ```python
 def clearPlan(self) # verwijder alle geplande acties.
