@@ -25,12 +25,11 @@ def __init__(self, type: str, name: str, color: str, character: str): # zet eige
 ```python
 def act(self, nearCreatures, nearItems): # deze methode uitbreiden om jouw creature slimmer te laten reageren
 ```
-**Parameters:**
+parameters:
 
 * nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
 * nearItems: de lijst van nabije items, gesorteerd op afstand.
-
-##### Code voorbeeld:
+voorbeeld:
 ```python
 def act(self, nearCreatures, nearItems):
   if len(nearCreatures) > 0 and self.attack > 0 and \ 
@@ -42,7 +41,7 @@ def act(self, nearCreatures, nearItems):
 ```python
 def __str__(self) # geef beschrijving van de creature terug (string)
 ```
-#### Code voorbeeld
+voorbeeld:
 ```python
 def __str__(self): 
     return 'Sire ' + self.name + ' the Magnificant' 
@@ -50,11 +49,11 @@ def __str__(self):
 ```python
 def show(self): # geef het character en de kleur terug van de creature in arena
 ```
-Moet teruggeven: 
+moet teruggeven: 
 
 * het character van de creature dat wordt getoond op zijn positie in de arena
 * de kleur van de creature dat wordt getoond op zijn positie in de arena
-#### Code voorbeeld
+voorbeeld:
 ```python
 def show(self):
     if self.health < 4:
@@ -112,27 +111,23 @@ item.x # x-positie in arena
 item.y # y-positie in arena
 ```
 ### Arena Class
-#### methodes die je kan uitbreiden/aanpassen vanuit jouw extended class
+#### methodes die je kan gebruiken:
 ```python
-def __init__(self, width: int, height: int):  # bepaalt de afmetingen van het slagveld bij creatie.
+arena = Arena(30,30) # maak een arena met breedte en hoogte van het slagveld
+```
+arena.registerCreature(creature) # registreer een creature en plaatst het random in het slagveld
+```
+```python
+arena.registerSource(HealthPack,0.05) # registreer een source en plaats het random verspreid in het slagveld
+```
+parameters:
 
-### registerCreature(creature: Creature):
-Registreer een creature en plaatst het random in het slagveld
-#### Code voorbeeld
+* itemClass: core.HealthPack, core.Weapon of core.Armor
+* chance: kans op een nieuw item
 ```python
-arena.registerCreature(hero) # registreer een creature en plaats het random in het slagveld
+arena.start() # start het gevecht en toon de situatie
 ```
-```python
-arena.registerSource(itemClass, chance: float) # registreer een source en plaats het random verspreid in het slagveld
-```
-#### Parameters
-
-* itemClass -> core.HealthPack, core.Weapon of core.Armor
-* chance -> kans op een nieuw item
-```python
-arena.start() # start het gevecht en het toont de situatie
-```
-### Te lezen Arena properties (eigenschappen):
+#### Te lezen Arena properties (eigenschappen):
 ```python
 arena.width # breedte (horizontaal) van het slagveld
 arena.height # hoogte (verticaal) van het slagveld
