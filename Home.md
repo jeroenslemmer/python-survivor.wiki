@@ -15,7 +15,7 @@ Als uitbreiding op de **Creature** class kan jij jouw eigen elite **MyCreature**
 * Arena class voor het registreren van creatures en sources, voor handige info en voor het starten van de battle.
 * Item class, waarvan afgeleid: Weapon, Armor en HealthPack waarvan je items kan oppikken in de arena
 
-## Creature class
+### Creature class
 Een object van deze class is een creature (wezen). Wat kan een creature doen?
 
 * Een creature kan reageren per beurt in de arena (Arena class). In de code van de **act** methode besluit het creature wat te doen:
@@ -31,7 +31,7 @@ Een object van deze class is een creature (wezen). Wat kan een creature doen?
 * Een creature kan van zich zelf nog niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid (logica) stop je in de code van de act-methode.
 
-## Arena class
+### Arena class
 Een object van deze class
 
 * is een gesloten en onveranderlijk slagveld voor creatures (wezens), sources (bronnen) en items (voorwerpen)
@@ -45,6 +45,8 @@ Een object van deze class
     * het slagveld met creatures en items
     * een log of laatste gebeurtenissen
     * een overzicht van de status van de creatures
+### Item Class
+Items ontstaan op sources in de arena. Ze kunnen een weapon, armor of healthpack zijn. Handig om op te picken en daardoor sterker te worden.
 ---
 ## Code
 ### survivor.py (hoofdprogramma)
