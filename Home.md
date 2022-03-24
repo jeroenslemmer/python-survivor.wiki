@@ -45,8 +45,9 @@ Een object van deze class
     * het slagveld met creatures en items
     * een log of laatste gebeurtenissen
     * een overzicht van de status van de creatures
-### Item Class
+### Item class
 Items ontstaan op sources in de arena. Ze kunnen een weapon, armor of healthpack zijn. Handig om op te picken en daardoor sterker te worden.
+
 ---
 ## Code
 ### survivor.py (hoofdprogramma)
