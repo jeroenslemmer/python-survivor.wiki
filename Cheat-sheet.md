@@ -54,7 +54,11 @@ def show(self):
 ```python
 def __str__(self) # geef beschrijving van de creature terug (string)
 ```
-
+#### Code voorbeeld
+```python
+def __str__(self): 
+    return 'Sire ' + self.name + ' the Magnificant' 
+```
 ##### Vanuit de act methode aan te roepen:
 ```python
 self.moveRight() # beweeg de creature naar rechts in de arena, pik eventuele items op.
@@ -91,11 +95,6 @@ self.clearPlan() # verwijder alle geplande acties.
 ```
 
 
-#### Code voorbeeld
-```python
-def __str__(self): 
-    return 'Sire ' + self.name + ' the Magnificant' 
-```
 ### Te gebruiken Creature properties:
 #### name: str --> naam
 #### type: type --> type
