@@ -20,10 +20,10 @@ class MyCreature(core.Creature):
 ```
 #### methodes die je kan gebruiken binnen jouw extended class
 ```python
-def __init__(self, type: str, name: str, color: str, character: str) # bepaalt de eigenschappen van een Creature object
+def __init__(self, type: str, name: str, color: str, character: str): # zet eigenschappen van Creature 
 ```
 ```python
-def act(self, nearCreatures, nearItems) # deze methode uitbreiden om jouw creature slimmer te laten reageren
+def act(self, nearCreatures, nearItems): # deze methode uitbreiden om jouw creature slimmer te laten reageren
 ```
 **Parameters:**
 
@@ -69,13 +69,13 @@ self.moveTo(object) # loop in de richting van een object (item of creature)
 self.moveFrom(object) # loop weg van een object (item of creature)
 ```
 ```python
-self.hasPlan() # vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
+self.hasPlan() # vraag of er nog acties zijn gepland. geeft true als nog acties gepland.
 ```
 ```python
 self.clearPlan() # verwijder alle geplande acties.
 ```
-### show() 
-Geeft het character (symbool of letter) en de kleur terug van de creature zoals te tonen in de arena
+```python
+def show(self): # geef het character en de kleur terug van de creature in arena
 Moet teruggeven: 
 
 * het character van de creature dat wordt getoond op zijn positie in de arena
@@ -87,10 +87,10 @@ def show(self):
         return 'R', 'red'
 ```
 ### `__str__`() 
-Geeft de string terug die het object van de creature beschrijft
+
 #### Code voorbeeld
 ```python
-def str(self):
+def __str__(self): 
     return 'Sire ' + self.name + ' the Magnificant' 
 ```
 ### Te gebruiken Creature properties:
