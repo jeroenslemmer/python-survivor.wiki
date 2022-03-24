@@ -46,7 +46,8 @@ Een object van deze class
     * een log of laatste gebeurtenissen
     * een overzicht van de status van de creatures
 ---
-## survivor.py (hoofdprogramma)
+## Code
+### survivor.py (hoofdprogramma)
 #### Hoe maak je een creature van jouw class in survivor.py?
 ```python
 from MyCreature import MyCreature
