@@ -59,7 +59,7 @@ def __str__(self) # geef beschrijving van de creature terug (string)
 def __str__(self): 
     return 'Sire ' + self.name + ' the Magnificant' 
 ```
-##### Vanuit de act methode aan te roepen:
+#### Methodes vanuit de act() methode aan te roepen:
 ```python
 self.moveRight() # beweeg de creature naar rechts in de arena, pik eventuele items op.
 ```
