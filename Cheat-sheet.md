@@ -10,7 +10,7 @@ arena = core.Arena(15,15)
 arena.registerCreature(hero)
 ```
 ### Creature class
-#### Hoe leid je mijn MyCreature (extended) class af van de core.Creature class
+#### Hoe leid je jouw MyCreature (extended) class af van de core.Creature class
 ```python
 import core
 class MyCreature(core.Creature):
