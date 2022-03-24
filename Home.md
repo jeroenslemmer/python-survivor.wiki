@@ -136,9 +136,11 @@ self.wander() # loop in een willekeurige richting
 ```
 ```python
 self.moveTo(object) # loop in de richting van een object (item of creature)
+self.moveTo((x,y)) # loop in de richting van positie x,y
 ```
 ```python
 self.moveFrom(object) # loop weg van een object (item of creature)
+self.moveFrom((x,y)) # loop weg van positie x,y
 ```
 ```python
 self.hasPlan() # vraag of er nog acties zijn gepland. geeft true als nog acties gepland.
