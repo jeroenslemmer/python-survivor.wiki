@@ -18,7 +18,7 @@ class MyCreature(core.Creature):
     def act(nearCreatures, nearItems):
         self.wander() # nog niet erg slim, maar goed!
 ```
-#### methodes die je kan gebruiken binnen jouw extended class
+#### methodes die je kan uitbreiden/aanpassen binnen jouw extended class
 ```python
 def __init__(self, type: str, name: str, color: str, character: str): # zet eigenschappen van Creature 
 ```
@@ -38,6 +38,21 @@ def act(self, nearCreatures, nearItems): # deze methode uitbreiden om jouw creat
         self.hit(nearCreatures[0])
       else:
         self.wander()
+```
+```python
+def show(self): # geef het character en de kleur terug van de creature in arena
+Moet teruggeven: 
+
+* het character van de creature dat wordt getoond op zijn positie in de arena
+* de kleur van de creature dat wordt getoond op zijn positie in de arena
+#### Code voorbeeld
+```python
+def show(self):
+    if self.health < 4:
+        return 'R', 'red'
+```
+```python
+def __str__(self) # geef beschrijving van de creature terug (string)
 ```
 
 ##### Vanuit de act methode aan te roepen:
@@ -74,19 +89,7 @@ self.hasPlan() # vraag of er nog acties zijn gepland. geeft true als nog acties 
 ```python
 self.clearPlan() # verwijder alle geplande acties.
 ```
-```python
-def show(self): # geef het character en de kleur terug van de creature in arena
-Moet teruggeven: 
 
-* het character van de creature dat wordt getoond op zijn positie in de arena
-* the kleur van de creature dat wordt getoond op zijn positie in de arena
-#### Code voorbeeld
-```python
-def show(self):
-    if self.health < 4:
-        return 'R', 'red'
-```
-### `__str__`() 
 
 #### Code voorbeeld
 ```python
