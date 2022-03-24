@@ -93,15 +93,23 @@ self.hasPlan() # vraag of er nog acties zijn gepland. geeft true als nog acties 
 ```python
 self.clearPlan() # verwijder alle geplande acties.
 ```
-#### Te lezen Creature properties (eigenschap):
+#### Te lezen Creature properties (eigenschappen)
 ```python
-creature.name #naam
-creature.type: type # type
-creature.x # x-positie in arena
-creature.y: # y-positie in arena
-creature.attack # aanvalskracht 
-creature.defense: # verdedigingskracht
-creature.health # gezondheid, nul of minder betekent dood!!
+self.name #naam
+self.type type # type
+self.x # x-positie in arena
+self.y # y-positie in arena
+self.attack # aanvalskracht 
+self.defense # verdedigingskracht
+self.health # gezondheid, nul of minder betekent dood!!
+```
+### Item Class (Weapon, Armor, HealthPack)
+#### Te lezen Creature properties (eigenschappen)
+```python
+item.type # ItemType.WEAPON of ItemType.ARMOR of ItemType.HEALTHPACK
+item.x # x-positie in arena
+item.y # y-positie in arena
+```
 ### Arena Class
 Een object van deze class
 
