@@ -156,7 +156,7 @@ creature.attack # aanvalskracht
 creature.defense # verdedigingskracht
 creature.health # gezondheid, nul of minder betekent dood!!
 ```
-### Item class (Weapon, Armor, HealthPack)
+### Item class 
 #### Te lezen Item properties (eigenschappen)
 ```python
 item.type # ItemType.WEAPON of ItemType.ARMOR of ItemType.HEALTHPACK
