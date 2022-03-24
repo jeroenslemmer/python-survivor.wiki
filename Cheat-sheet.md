@@ -93,17 +93,16 @@ self.hasPlan() # vraag of er nog acties zijn gepland. geeft true als nog acties 
 ```python
 self.clearPlan() # verwijder alle geplande acties.
 ```
-
-
-### Te gebruiken Creature properties:
-#### name: str --> naam
-#### type: type --> type
-#### x: int --> x-positie in arena
-#### y: int --> y-positie in arena
-#### attack: int --> aanvalskracht 
-#### defense: int --> verdedigingskracht
-#### health: int --> gezondheid, nul of minder betekent het einde!!
-## Arena Class
+#### Te lezen Creature properties (eigenschap):
+```python
+creature.name #naam
+creature.type: type # type
+creature.x # x-positie in arena
+creature.y: # y-positie in arena
+creature.attack # aanvalskracht 
+creature.defense: # verdedigingskracht
+creature.health # gezondheid, nul of minder betekent dood!!
+### Arena Class
 Een object van deze class
 
 * is een gesloten en onveranderlijk slagveld voor creatures (wezens), sources (bronnen) en items (voorwerpen)
