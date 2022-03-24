@@ -95,13 +95,13 @@ self.clearPlan() # verwijder alle geplande acties.
 ```
 #### Te lezen Creature properties (eigenschappen)
 ```python
-self.name #naam
-self.type type # type
-self.x # x-positie in arena
-self.y # y-positie in arena
-self.attack # aanvalskracht 
-self.defense # verdedigingskracht
-self.health # gezondheid, nul of minder betekent dood!!
+creature.name #naam
+creature.type type # type
+creature.x # x-positie in arena
+creature.y # y-positie in arena
+creature.attack # aanvalskracht 
+creature.defense # verdedigingskracht
+creature.health # gezondheid, nul of minder betekent dood!!
 ```
 ### Item Class (Weapon, Armor, HealthPack)
 #### Te lezen Creature properties (eigenschappen)
@@ -111,45 +111,29 @@ item.x # x-positie in arena
 item.y # y-positie in arena
 ```
 ### Arena Class
-Een object van deze class
-
-* is een gesloten en onveranderlijk slagveld voor creatures (wezens), sources (bronnen) en items (voorwerpen)
-* kan registreren:
-    * creatures (Creature class)
-    * sources van items van een bepaald type
-* laat alle creatures per beurt iets doen
-* laat alle sources per beurt een item maken (met een bepaalde kans)
-* toont de volgende informatie:
-
-    * het slagveld met creatures en items
-    * een log of laatste gebeurtenissen
-    * een overzicht van de status van de creatures
-## methodes die je kan gebruiken vanuit jouw extended class
-### `__init__`(width: int, height: int) 
-Bepaalt de afmetingen van het slagveld bij creatie.
+#### methodes die je kan uitbreiden/aanpassen vanuit jouw extended class
+```python
+def __init__(self, width: int, height: int):  # bepaalt de afmetingen van het slagveld bij creatie.
 
 ### registerCreature(creature: Creature):
 Registreer een creature en plaatst het random in het slagveld
 #### Code voorbeeld
 ```python
-    arena.registerCreature(hero)
+arena.registerCreature(hero) # registreer een creature en plaats het random in het slagveld
 ```
-### registerSource(itemClass, chance: float)
-Registreer een source en plaats het random verspreid in het slagveld.
+```python
+arena.registerSource(itemClass, chance: float) # registreer een source en plaats het random verspreid in het slagveld
+```
 #### Parameters
+
 * itemClass -> core.HealthPack, core.Weapon of core.Armor
 * chance -> kans op een nieuw item
-#### Code voorbeeld
 ```python
-    arena.registerSource(core.Weapon, 0.02)
+arena.start() # start het gevecht en het toont de situatie
 ```
-### start()
-start het gevecht en het toont de situatie
-#### Code voorbeeld
+### Te lezen Arena properties (eigenschappen):
 ```python
-    arena.start()
+arena.width # breedte (horizontaal) van het slagveld
+arena.height # hoogte (verticaal) van het slagveld
+arena.pause # Bool --> moet het proces bij elke beurt worden gepauzeerd voor debugging?
 ```
-### Te gebruiken Arena properties:
-#### width: int --> breedte (horizontaal) van het slagveld
-#### height: int --> hoogte (verticaal) van het slagveld
-#### pause: Bool --> moet het proces bij elke beurt worden gepauzeerd voor debugging?
