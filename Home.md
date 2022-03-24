@@ -9,25 +9,11 @@ Survivor is een python terminal programma dat een arena toont met creatures (wez
 Het programma survivor.py gebruikt de **core library** met daarin de base class **Creature**.
 Als uitbreiding op de **Creature** class kan jij jouw eigen elite **MyCreature** class maken met allerlei slimmigheden. Je gebruikt daarbij de handige methods uit base **Creature** class en de informatie die je elke keer krijgt uit de omgeving van de arena.
 
-### Hoe maak je een creature van jouw class in survivor.py?
-```python
-from MyCreature import MyCreature
-
-hero = MyCreature(name='Hero', character='P')
-
-```
-### Hoe registreer je jouw creature in de arena?
-```python
-import core
-
-arena = core.Arena(15,15)
-arena.registerCreature(hero)
-```
-
 ## Welke classes moet je gebruiken?
 
 * Creature class die jij extendt naar jouw **MyCreature** class
 * Arena class voor het registreren van creatures en sources, voor handige info en voor het starten van de battle.
+* Item class, waarvan afgeleid: Weapon, Armor en HealthPack waarvan je items kan oppikken in de arena
 
 ## Creature class
 Een object van deze class is een creature (wezen). Wat kan een creature doen?
@@ -44,137 +30,8 @@ Een object van deze class is een creature (wezen). Wat kan een creature doen?
    
 * Een creature kan van zich zelf nog niet goed besluiten hoe te reageren op nabije voorwerpen en wezens. 
      Deze slimheid moet worden gecodeerd in een uitgebreide (extended) class! Alle slimheid (logica) stop je in de code van de act-methode.
-```python
-import core
-class MyCreature(core.Creature):
-# hierna komt jouw slimme code:
-    def act(nearCreatures, nearItems):
-        self.wander() # nog niet erg slim, maar goed!
-```
-enzovoort...
-## methodes die je kan gebruiken vanuit jouw extended class
 
-### `__init__`(type: str, name: str, color: str, character: str)
-Bepaalt de eigenschappen bij het maken van een Creature object
-#### Code voorbeeld
-```python
-hero = MyCreature('knight','Ivanhoe','white','I')
-```
-### act(nearCreatures, nearItems) 
-**Deze method MOET je coderen om de creature slimmer te maken**. Het bepaalt hoe de creature reageert met acties zoals lopen of aanvallen. Een creature kan meerdere acties plannen, maar er kan maar één actie worden uitgevoerd per beurt. Methode act() wordt automatisch aangeroepen door de arena aan het begin van elke beurt. 
-#### Parameters:
-
-* nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
-
-* nearItems: de lijst van nabije items, gesorteerd op afstand.
-
-#### Code voorbeeld:
-```python
-    def act(self, nearCreatures, nearItems):
-      if len(nearCreatures) > 0 and self.attack > 0 and nearCreatures[0].x == self.x and nearCreatures[0].y == self.y:
-        self.hit(nearCreatures[0])
-      else:
-        self.wander()
-```
-### moveRight()
-Beweeg de creature naar rechts in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveRight()
-```
-### moveLeft()
-Beweeg de creature naar links in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveLeft()
-```
-### moveDown()
-Beweeg de creature naar beneden in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveDown()
-```
-### moveUp()
-Beweeg de creature naar boven in de arena, pik eventuele items op.
-#### Code voorbeeld
-```python 
-self.moveUp()
-```
-### hit(enemy: Creature)
-Val een enemy aan als hij op dezelfde positie is als de creature. De schade hangt af van de attack van de creature en defense van de enemy. Aanvallen kost wel aanvalskracht (attack), dus zorg dat je gelijk raak slaat.
-#### Code voorbeeld
-```python
-enemy = nearCreatures[x]
-self.hit(enemy)
-```
-### wait()
-Doe niets en wacht af.
-#### Code voorbeeld
-```python
-self.wait()
-```
-### wander()
-Loop in een willekeurige richting
-#### Code voorbeeld
-```python
-self.wander()
-```
-### moveTo(object)
-Loop in de richting van een object (item of creature)
-#### Code voorbeeld
-```python
-object = nearbyItems[x]
-self.moveTo(object)
-```
-### moveFrom(object)
-Loop weg van een object (item of creature)
-#### Code voorbeeld
-```python
-object = nearbyCreature[x]
-self.moveFrom(object)
-```
-### hasPlan()
-Vraag of er nog acties zijn gepland. hasPlan() geeft true terug (return True) als er acties gepland staan.
-#### Code voorbeeld
-```python
-if self.hasPlan():
-    self.wait()
-```
-### clearPlan()
-Verwijder alle geplande acties.
-#### Code voorbeeld
-```python
-if self.hasPlan():
-    self.clearPlan()
-```
-### show() 
-Geeft het character (symbool of letter) en de kleur terug van de creature zoals te tonen in de arena
-Moet teruggeven: 
-
-* het character van de creature dat wordt getoond op zijn positie in de arena
-* the kleur van de creature dat wordt getoond op zijn positie in de arena
-#### Code voorbeeld
-```python
-def show(self):
-    if self.health < 4:
-        return 'R', 'red'
-```
-### `__str__`() 
-Geeft de string terug die het object van de creature beschrijft
-#### Code voorbeeld
-```python
-def str(self):
-    return 'Sire ' + self.name + ' the Magnificant' 
-```
-### Te gebruiken Creature properties:
-#### name: str --> naam
-#### type: type --> type
-#### x: int --> x-positie in arena
-#### y: int --> y-positie in arena
-#### attack: int --> aanvalskracht 
-#### defense: int --> verdedigingskracht
-#### health: int --> gezondheid, nul of minder betekent het einde!!
-## Arena Class
+## Arena class
 Een object van deze class
 
 * is een gesloten en onveranderlijk slagveld voor creatures (wezens), sources (bronnen) en items (voorwerpen)
@@ -188,32 +45,140 @@ Een object van deze class
     * het slagveld met creatures en items
     * een log of laatste gebeurtenissen
     * een overzicht van de status van de creatures
-## methodes die je kan gebruiken vanuit jouw extended class
-### `__init__`(width: int, height: int) 
-Bepaalt de afmetingen van het slagveld bij creatie.
+---
 
-### registerCreature(creature: Creature):
-Registreer een creature en plaatst het random in het slagveld
-#### Code voorbeeld
+#### Hoe maak je een creature van jouw class in survivor.py?
 ```python
-    arena.registerCreature(hero)
+from MyCreature import MyCreature
+hero = MyCreature(name='Hero', character='P')
 ```
-### registerSource(itemClass, chance: float)
-Registreer een source en plaats het random verspreid in het slagveld.
-#### Parameters
-* itemClass -> core.HealthPack, core.Weapon of core.Armor
-* chance -> kans op een nieuw item
-#### Code voorbeeld
+#### Hoe registreer je jouw creature in de arena?
 ```python
-    arena.registerSource(core.Weapon, 0.02)
+import core
+arena = core.Arena(15,15)
+arena.registerCreature(hero)
 ```
-### start()
-start het gevecht en het toont de situatie
-#### Code voorbeeld
+### Creature class
+#### Hoe leid je jouw MyCreature (extended) class af van de core.Creature class
 ```python
-    arena.start()
+import core
+class MyCreature(core.Creature):
+# hierna komt jouw slimme code:
+    def act(nearCreatures, nearItems):
+        self.wander() # nog niet erg slim, maar goed!
 ```
-### Te gebruiken Arena properties:
-#### width: int --> breedte (horizontaal) van het slagveld
-#### height: int --> hoogte (verticaal) van het slagveld
-#### pause: Bool --> moet het proces bij elke beurt worden gepauzeerd voor debugging?
+#### methodes die je kunt uitbreiden/aanpassen binnen jouw extended class
+```python
+def __init__(self, type: str, name: str, color: str, character: str): # zet eigenschappen van Creature 
+```
+```python
+def act(self, nearCreatures, nearItems): # deze methode uitbreiden om jouw creature slimmer te laten reageren
+```
+parameters:
+
+* nearCreatures: de lijst van nabije creatures, gesorteerd op afstand.
+* nearItems: de lijst van nabije items, gesorteerd op afstand.
+voorbeeld:
+```python
+def act(self, nearCreatures, nearItems):
+  if len(nearCreatures) > 0 and self.attack > 0 and \ 
+    nearCreatures[0].x == self.x and nearCreatures[0].y == self.y:
+    self.hit(nearCreatures[0])
+  else:
+    self.wander()
+```
+```python
+def __str__(self) # geef beschrijving van de creature terug (string)
+```
+voorbeeld:
+```python
+def __str__(self): 
+    return 'Sire ' + self.name + ' the Magnificant' 
+```
+```python
+def show(self): # geef het character en de kleur terug van de creature in arena
+```
+moet teruggeven: 
+
+* het character van de creature dat wordt getoond op zijn positie in de arena
+* de kleur van de creature dat wordt getoond op zijn positie in de arena
+voorbeeld:
+```python
+def show(self):
+    if self.health < 4:
+        return 'R', 'red'
+```
+#### Methodes vanuit de act() methode aan te roepen:
+```python
+self.moveRight() # beweeg de creature naar rechts in de arena, pik eventuele items op.
+```
+```python
+self.moveLeft() # beweeg de creature naar links in de arena, pik eventuele items op.
+```
+```python
+self.moveDown() # beweeg de creature naar beneden in de arena, pik eventuele items op.
+```
+```python
+self.moveUp() # beweeg de creature naar omhoog in de arena, pik eventuele items op.
+```
+```python
+self.hit(enemy) val een enemy aan als hij op dezelfde positie is als de creature.
+```
+```python
+self.wait() # doe niets en wacht af.
+```
+```python
+self.wander() # loop in een willekeurige richting
+```
+```python
+self.moveTo(object) # loop in de richting van een object (item of creature)
+```
+```python
+self.moveFrom(object) # loop weg van een object (item of creature)
+```
+```python
+self.hasPlan() # vraag of er nog acties zijn gepland. geeft true als nog acties gepland.
+```
+```python
+self.clearPlan() # verwijder alle geplande acties.
+```
+#### Te lezen Creature properties (eigenschappen)
+```python
+creature.name #naam
+creature.type type # type
+creature.x # x-positie in arena
+creature.y # y-positie in arena
+creature.attack # aanvalskracht 
+creature.defense # verdedigingskracht
+creature.health # gezondheid, nul of minder betekent dood!!
+```
+### Item class (Weapon, Armor, HealthPack)
+#### Te lezen Creature properties (eigenschappen)
+```python
+item.type # ItemType.WEAPON of ItemType.ARMOR of ItemType.HEALTHPACK
+item.x # x-positie in arena
+item.y # y-positie in arena
+```
+### Arena class
+#### methodes die je kunt gebruiken:
+```python
+arena = Arena(30,30) # maak een arena met breedte en hoogte van het slagveld
+```
+arena.registerCreature(creature) # registreer een creature en plaatst het random in het slagveld
+```
+```python
+arena.registerSource(HealthPack,0.05) # registreer een source en plaats het random verspreid in het slagveld
+```
+parameters:
+
+* itemClass: core.HealthPack, core.Weapon of core.Armor
+* chance: kans op een nieuw item
+```python
+arena.start() # start het gevecht en toon de situatie
+```
+#### Te lezen Arena properties (eigenschappen):
+```python
+arena.width # breedte (horizontaal) van het slagveld
+arena.height # hoogte (verticaal) van het slagveld
+arena.pause # Bool --> moet het proces bij elke beurt worden gepauzeerd voor debugging?
+```
